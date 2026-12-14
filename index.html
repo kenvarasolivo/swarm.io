@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#031726" />
+    <title>SWARM.io — Become a living hurricane</title>
+    <link rel="icon" href="./mark.svg" />
+  </head>
+  <body>
+    <main id="menu">
+      <img src="./mark.svg" class="mark" alt="" />
+      <h1 aria-label="SWARM.io">
+        <svg
+          viewBox="0 0 471 74"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="9.5"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M56 11 Q46 5 31 5 C14 5 6 11 6 21 C6 44 55 29 55 52 C55 63 45 69 29 69 Q13 69 3 61" />
+          <path d="M71 5 L91 68 L114 7 L137 68 L157 5 M165 70 L198 6 L231 70" />
+          <path d="M252 70 V7 H280 C312 7 312 44 280 44 H253 M280 44 L305 70 M326 70 V6 L358 49 L390 6 V70" />
+          <g stroke="#65ffe1" stroke-width="6.8">
+            <path d="M426 33 V70" />
+            <circle cx="452" cy="52" r="15.5" />
+            <circle cx="426" cy="21" r="4.3" stroke="none" fill="#65ffe1" />
+            <circle cx="409" cy="65" r="5" stroke="none" fill="#65ffe1" />
+          </g>
+        </svg>
+      </h1>
+      <p class="tag">Become a living hurricane.</p>
+      <form id="dive">
+        <label id="namebox"
+          ><i data-icon="person"></i
+          ><input
+            id="name"
+            autocomplete="off"
+            maxlength="16"
+            aria-label="Player name"
+            placeholder="Enter your name"
+            spellcheck="false"
+        /></label>
+        <button class="primary">Dive In <i data-icon="go"></i></button>
+      </form>
+      <button id="help"><i data-icon="pad"></i>How to play</button>
+      <div id="record"></div>
+    </main>
+    <div id="tools">
+      <button class="round" id="sound" aria-label="Toggle sound" title="Sound (M)"></button>
+      <button class="round" id="settings" aria-label="Settings" title="Settings">
+        <i data-icon="gear"></i>
+      </button>
+    </div>
+    <div id="hud" hidden>
+      <div id="population">
+        <div><i data-icon="school"></i><strong id="count"></strong></div>
+        <span id="stage"></span>
+        <div class="track"><div></div></div>
+        <small id="region"></small>
+      </div>
+      <div id="ranks"></div>
+      <div id="labels"></div>
+      <div id="toast"></div>
+      <div id="warning"><i data-icon="warn"></i><span></span></div>
+      <div id="formation"></div>
+      <div id="hints"><span>Shift</span> Boost <span>RMB</span> Guard <span>Space</span> Split</div>
+      <div id="pointer"></div>
+    </div>
+    <div id="overlay" hidden>
+      <section id="panel" role="dialog" aria-modal="true" aria-labelledby="heading"></section>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
